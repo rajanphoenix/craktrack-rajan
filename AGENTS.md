@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## CareTrack architecture
+- Keep fictional clinical data and simulated sessions in the versioned browser store; this app deliberately needs no external backend.
+- Keep workflow validation in the pure care engine and derive eligibility, occupancy and analytics from records, so every role observes the same rules.
+- Use TanStack's index and splat content routes for the role-specific demo URLs; role checks and screens share one CareTrack workspace to avoid divergent workflows.
+- Keep facility-local date calculations centralized and reconcile approvals on changes and a periodic clock, so date-sensitive rules cannot drift.
